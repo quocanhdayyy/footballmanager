@@ -1,8 +1,8 @@
 # GW38 Lineup
 
-- **Bank:** £36.8m
+- **Bank:** £36.9m
 - **Hits:** 0
-- **Squad Value:** £63.2m
+- **Squad Value:** £63.1m
 - **XI Expected Points (incl. captain):** 65.0
 
 ## Starting XI
@@ -10,7 +10,7 @@
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
 | Kinsky | TOT | GK | 5.0 | 4.92 | 4.92 |  |
-| Bassey | FUL | DEF | 5.4 | 4.77 | 4.77 |  |
+| Bassey | FUL | DEF | 5.3 | 4.77 | 4.77 |  |
 | Pedro Porro | TOT | DEF | 5.3 | 5.77 | 5.77 |  |
 | Robinson | FUL | DEF | 5.3 | 5.09 | 5.09 |  |
 | Danso | TOT | DEF | 5.2 | 5.68 | 5.68 |  |
