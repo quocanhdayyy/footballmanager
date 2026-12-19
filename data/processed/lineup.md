@@ -1,8 +1,8 @@
 # GW38 Lineup
 
-- **Bank:** £36.9m
+- **Bank:** £37.0m
 - **Hits:** 0
-- **Squad Value:** £63.1m
+- **Squad Value:** £63.0m
 - **XI Expected Points (incl. captain):** 65.0
 
 ## Starting XI
@@ -28,7 +28,7 @@
 | Hermansen | WHU | GK | 4.5 | 4.48 | 4.48 |  |
 | Truffert | BOU | DEF | 4.9 | 4.45 | 4.45 |  |
 | Rayan | BOU | MID | 0.5 | 4.53 | 4.53 |  |
-| Cherki | MCI | MID | 4.7 | 4.28 | 4.28 |  |
+| Cherki | MCI | MID | 4.6 | 4.28 | 4.28 |  |
 
 ## Transfers
 
