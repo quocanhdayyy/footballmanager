@@ -12,9 +12,9 @@
 | Kinsky | TOT | GK | 5.0 | 4.92 | 4.92 |  |
 | Bassey | FUL | DEF | 5.3 | 4.77 | 4.77 |  |
 | Pedro Porro | TOT | DEF | 5.3 | 5.77 | 5.77 |  |
-| Robinson | FUL | DEF | 5.3 | 5.09 | 5.09 |  |
+| Robinson | FUL | DEF | 5.2 | 5.09 | 5.09 |  |
 | Danso | TOT | DEF | 5.2 | 5.68 | 5.68 |  |
-| B.Fernandes | MUN | MID | 5.2 | 5.59 | 5.59 | (VC) |
+| B.Fernandes | MUN | MID | 5.3 | 5.59 | 5.59 | (VC) |
 | M.Fernandes | WHU | MID | 0.6 | 4.74 | 4.74 |  |
 | Saka | ARS | MID | 6.2 | 5.03 | 5.03 |  |
 | Haaland | MCI | FWD | 5.4 | 11.37 | 5.68 | (C) |
